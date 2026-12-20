@@ -1,10 +1,12 @@
 # Universal exponent pairs for products of generalised Cauchy–Stieltjes transforms, and a negative answer to a question of Batty, Gomilko and Tomilov on fractional power conjugation
 
-Paper (`44` pp.) and complete unconditional Lean 4 formalisation by Dmitry Serikov (`dmitry.serikoff@gmail.com`).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460599.svg)](https://doi.org/10.5281/zenodo.25460599)
+
+Paper (`45` pp.) and complete unconditional Lean 4 formalisation by Dmitry Serikov (`dmitry.serikoff@gmail.com`).
 
 ## Contents
 
-- `paper/cauchy_stieltjes_universal_pairs_complete.pdf` (`paper/cauchy_stieltjes_universal_pairs_complete.tex`, `paper/references.bib`): self-contained manuscript (`44` pages) with an exact bijective dictionary to all `632` public Lean declarations.
+- `paper/cauchy_stieltjes_universal_pairs_complete.pdf` (`paper/cauchy_stieltjes_universal_pairs_complete.tex`, `paper/references.bib`): self-contained manuscript (`45` pages) with an exact bijective dictionary to all `632` public Lean declarations.
 - `CauchyStieltjesUniversalPairs/` (`12` proof modules), `CauchyStieltjesUniversalPairs.lean`, and `AxiomAudit.lean`: standalone Lean 4 library built on Lean `v4.36.0` and Mathlib `v4.36.0`.
 - `scripts/verify_cauchy_stieltjes_universal_pairs.py` and `scripts/cauchy_stieltjes_universal_pairs_verification.json`: deterministic numerical illustration stand (`33/33` checks passing).
 
@@ -28,7 +30,7 @@ $$(\alpha_1, \alpha_2) \text{ is universal} \iff \alpha_1 + \alpha_2 < 1 \quad\t
 | Exclusion of $\alpha_1 + \alpha_2 > 1$ outside the corner triangles attached to $(2\mathbb{N}_+)^2$ | Exact trigonometric sign classification against homogeneous half-line power-law measures | `SignClassification`, `PowerLawExclusion` |
 | Exclusion of the critical line $\alpha_1 + \alpha_2 = 1$ | Elementary Kac–Krein-free proof and formalisation of logarithmic mass divergence along the positive imaginary axis (cf. Gomilko–Tomilov 2025, Thm. 7.10 and Ex. 7.13) | `BoundaryLineOne` |
 | Exclusion of every non-lattice point in the corner triangles $(2m_1 - \delta_1, 2m_2 - \delta_2)$, $0 < \delta_1 + \delta_2 < 1$ | Homogeneous left measure paired with a bi-infinite lacunary right measure; closed-form Taylor subtraction, simple-pole residue $-\binom{\alpha_1 - 2}{2m_1 + 2m_2 - 2} < 0$, two-sided tail bounds, and fixed-$(a,b)$ / large-$\lambda_0$ assembly | `CornerWitnessConstruction`, `CornerTriangleElimination`, `UniversalPairs` |
-| Negative resolution of the open question of Batty–Gomilko–Tomilov (*Adv. Math.* **308** (2017), 896–940, p. 910, following Prop. 3.3(2)) on fractional power conjugation for $\alpha \in (1/2, 1)$ | $f(x) = 1 - e^{-x}$ is a Bernstein function while $x \mapsto f(x^{99/100})^{100/99}$ is not, certified in the Lean kernel by a $9 \times 9$ integer-cleared Hankel quadratic form at $x = 6$ | `PowerConjugationObstruction` |
+| Negative resolution of the open question of Batty–Gomilko–Tomilov (*Adv. Math.* **308** (2017), 896–940, following Prop. 3.3(2) and Ex. 3.10) on fractional power conjugation for $\alpha \in (1/2, 1)$ | $f(x) = 1 - e^{-x}$ is a Bernstein function while $x \mapsto f(x^{99/100})^{100/99}$ is not, certified in the Lean kernel by a $9 \times 9$ integer-cleared Hankel quadratic form at $x = 6$ | `PowerConjugationObstruction` |
 
 ## Building and auditing the Lean 4 library
 

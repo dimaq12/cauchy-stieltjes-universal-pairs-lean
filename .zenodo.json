@@ -2,13 +2,14 @@
   "title": "Universal exponent pairs for products of generalised Cauchy-Stieltjes transforms, and a negative answer to a question of Batty, Gomilko and Tomilov on fractional power conjugation",
   "upload_type": "publication",
   "publication_type": "preprint",
+  "access_right": "open",
   "license": "Apache-2.0",
   "creators": [
     {
       "name": "Serikov, Dmitry"
     }
   ],
-  "description": "Paper and complete unconditional Lean 4 (v4.36.0 / Mathlib v4.36.0) formalisation proving that a pair of positive orders (alpha_1, alpha_2) is universal for products of positive generalised Cauchy-Stieltjes transforms across the full weighted measure classes M^+_{alpha_1}(R) x M^+_{alpha_2}(R) if and only if alpha_1 + alpha_2 < 1 or (alpha_1, alpha_2) lies in the positive even lattice (2 N_+)^2, together with an unconditional negative answer to the open question of Batty, Gomilko and Tomilov (Adv. Math. 308 (2017), p. 910, following Prop. 3.3(2)) on fractional power conjugation of Bernstein functions for alpha in (1/2, 1) via an exact 9x9 integer-cleared Hankel certificate for f(x) = 1 - exp(-x) at exponent 99/100. All 632 public Lean declarations are audited by #print axioms and depend exclusively on Lean's three standard axioms (propext, Classical.choice, Quot.sound), with zero sorry, zero custom axioms, and zero native_decide.",
+  "description": "Paper and complete unconditional Lean 4 (v4.36.0 / Mathlib v4.36.0) formalisation proving that a pair of positive orders (alpha_1, alpha_2) is universal for products of positive generalised Cauchy-Stieltjes transforms across the full weighted measure classes M^+_{alpha_1}(R) x M^+_{alpha_2}(R) if and only if alpha_1 + alpha_2 < 1 or (alpha_1, alpha_2) lies in the positive even lattice (2 N_+)^2, together with an unconditional negative answer to the open question of Batty, Gomilko and Tomilov (Adv. Math. 308 (2017), following Prop. 3.3(2) and Ex. 3.10) on fractional power conjugation of Bernstein functions for alpha in (1/2, 1) via an exact 9x9 integer-cleared Hankel certificate for f(x) = 1 - exp(-x) at exponent 99/100. All 632 public Lean declarations are audited by #print axioms and depend exclusively on Lean's three standard axioms (propext, Classical.choice, Quot.sound), with zero sorry, zero custom axioms, and zero native_decide.",
   "keywords": [
     "generalised Cauchy-Stieltjes transform",
     "generalised Stieltjes function",
